@@ -1,5 +1,5 @@
-**### Author:**
-Shajeeuddin Zain
+**Author:**
+Shajeeuddin Zain Mohammed
 
 **Objective:**
 Design a simple cart pole and mountain car game without using Deep Q Networks.
